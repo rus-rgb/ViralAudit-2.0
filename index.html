@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralAudit - Data-Driven Ad Creative Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font: Inter for clean, professional look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #000000; 
+            color: #f5f5f5; 
+            overflow-x: hidden; 
+        }
+        
+        /* Subtle Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #fff 0%, #999 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Modern Button */
+        .btn-primary {
+            background: #fff; 
+            color: #000; 
+            font-weight: 600; 
+            padding: 14px 28px; 
+            border-radius: 8px; 
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+        .btn-primary:hover { 
+            background: #e0e0e0; 
+            transform: translateY(-2px);
+        }
+
+        /* Card Styling */
+        .feature-card {
+            background: #0a0a0a; 
+            border: 1px solid #222; 
+            padding: 32px; 
+            border-radius: 16px;
+            transition: border-color 0.3s ease;
+        }
+        .feature-card:hover { border-color: #444; }
+
+        /* Pricing Card */
+        .price-card {
+            background: #0a0a0a; 
+            border: 1px solid #222; 
+            padding: 40px; 
+            border-radius: 20px;
+            position: relative; 
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        .price-card.pro { 
+            border: 1px solid #fff; 
+            background: #0f0f0f;
+        }
+        
+        .check-icon { color: #fff; margin-right: 12px; font-size: 14px; }
+        .x-icon { color: #444; margin-right: 12px; font-size: 14px; }
+        .feature-list li { display: flex; align-items: center; margin-bottom: 12px; font-size: 14px; color: #aaa; }
+        .feature-list li.active { color: #eee; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- NAV -->
+    <nav class="border-b border-white/10 backdrop-blur-md fixed w-full z-50 bg-black/80">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex justify-between items-center">
+            <div class="text-lg font-bold tracking-tight text-white">ViralAudit</div>
+            <div class="flex gap-6 text-sm font-medium">
+                <a href="#features" class="text-gray-400 hover:text-white transition">Features</a>
+                <a href="#pricing" class="text-gray-400 hover:text-white transition">Pricing</a>
+                <a href="#pricing" class="bg-white text-black px-4 py-2 rounded-md hover:bg-gray-200 transition">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="pt-40 pb-32 px-6 text-center relative">
+        <!-- Subtle background glow -->
+        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[400px] bg-white/5 rounded-full blur-[120px] -z-10"></div>
+
+        <div class="inline-block mb-6 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-xs font-medium text-gray-300">
+            ✨ New: Competitor Benchmarking Engine
+        </div>
+        
+        <h1 class="text-5xl md:text-6xl font-bold mb-6 tracking-tight leading-[1.1] max-w-4xl mx-auto">
+            Stop Guessing.<br>
+            <span class="gradient-text">Audit Your Ads Before You Spend.</span>
+        </h1>
+        
+        <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+            The Chrome Extension that acts as your senior media buyer. Analyze hooks, pacing, and copy in seconds directly inside Facebook Ads Manager.
+        </p>
+        
+        <div class="flex justify-center gap-4">
+            <a href="#pricing" class="btn-primary">Get Started</a>
+            <a href="#demo" class="px-7 py-3.5 rounded-lg border border-white/10 hover:bg-white/5 transition font-medium text-sm flex items-center gap-2">
+                <i class="fa-solid fa-play text-xs"></i> Watch Demo
+            </a>
+        </div>
+
+        <!-- MOCKUP PLACEHOLDER -->
+        <div class="mt-20 max-w-5xl mx-auto border border-white/10 rounded-xl bg-[#111] p-2 shadow-2xl">
+            <div class="aspect-video bg-[#050505] rounded-lg flex items-center justify-center text-gray-600">
+                <span class="text-sm font-mono">[ Insert Product Screenshot or Video Here ]</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- FEATURES GRID -->
+    <section id="features" class="py-24 border-t border-white/5">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card">
+                    <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center mb-6 text-white">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Creative Audit</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Identify weak hooks and slow pacing instantly. Get a frame-by-frame breakdown of where users drop off.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center mb-6 text-white">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Copy Rewriter</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Get AI-generated script improvements based on high-performing viral structures.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center mb-6 text-white">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Policy Safety Check</h3>
+                    <p class="text-sm text-gray-400 leading-relaxed">Detect common ad policy violations like "Before/After" images before Facebook flags your account.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="py-24 border-t border-white/5">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">Simple Pricing</h2>
+                <p class="text-gray-400">Choose the plan that fits your scale.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
+                
+                <!-- STARTER PLAN -->
+                <div class="price-card">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white mb-2">Starter</h3>
+                        <div class="text-4xl font-bold text-white mb-6">$29 <span class="text-sm font-normal text-gray-500">/mo</span></div>
+                        <p class="text-sm text-gray-400 mb-8">Perfect for testing new products.</p>
+                        <ul class="feature-list">
+                            <li class="active"><i class="fa-solid fa-check check-icon"></i> 50 Video Audits / Month</li>
+                            <li class="active"><i class="fa-solid fa-check check-icon"></i> Basic Score & Analysis</li>
+                            <li><i class="fa-solid fa-xmark x-icon"></i> No Script Rewrites</li>
+                            <li><i class="fa-solid fa-xmark x-icon"></i> Standard Support</li>
+                        </ul>
+                    </div>
+                    <div class="mt-auto pt-8">
+                        <!-- LINK TO YOUR LEMON SQUEEZY STARTER CHECKOUT -->
+                        <a href="YOUR_STARTER_CHECKOUT_LINK" class="block w-full py-3 text-center border border-white/20 rounded-lg text-white hover:bg-white/5 transition text-sm font-medium">Start Free Trial</a>
+                    </div>
+                </div>
+
+                <!-- PRO PLAN -->
+                <div class="price-card pro">
+                    <div class="absolute top-0 right-0 bg-white text-black text-[10px] font-bold px-3 py-1 rounded-bl-lg">MOST POPULAR</div>
+                    <div>
+                        <h3 class="text-lg font-semibold text-white mb-2">Pro</h3>
+                        <div class="text-4xl font-bold text-white mb-6">$49 <span class="text-sm font-normal text-gray-500">/mo</span></div>
+                        <p class="text-sm text-gray-400 mb-8">For serious media buyers.</p>
+                        <ul class="feature-list">
+                            <li class="active"><i class="fa-solid fa-check check-icon"></i> 500 Video Audits / Month</li>
+                            <li class="active"><i class="fa-solid fa-check check-icon"></i> Advanced "Deep Think" Analysis</li>
+                            <li class="active"><i class="fa-solid fa-check check-icon"></i> <strong>Viral Script Rewrites</strong></li>
+                            <li class="active"><i class="fa-solid fa-check check-icon"></i> Policy Violation Check</li>
+                        </ul>
+                    </div>
+                    <div class="mt-auto pt-8">
+                        <!-- LINK TO YOUR LEMON SQUEEZY PRO CHECKOUT -->
+                        <a href="YOUR_PRO_CHECKOUT_LINK" class="block w-full py-3 text-center bg-white text-black rounded-lg hover:bg-gray-200 transition text-sm font-bold">Get Pro Access</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-white/5 text-center text-gray-600 text-xs">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>&copy; 2025 ViralAudit. All rights reserved.</div>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms of Service</a>
+                <a href="mailto:support@viralaudit.com" class="hover:text-white transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
